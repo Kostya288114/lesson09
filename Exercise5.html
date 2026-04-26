@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <!-- Задача 5 -->
+      <!-- Дано масив елементів. Знайти добуток додатних елементів. -->
+      <script>
+
+        let numberArray = [1, -4, -12, 5, 9, -9, 2, -1, 2, 4]
+        let product = 1
+
+        for (const number of numberArray) {
+          if (number > 0) {
+            product *= number
+          }
+        }
+
+        document.write(`${product}`)
+    </script>
+    </main>
+    <footer>
+    </footer>
+  </body>
+</html>
